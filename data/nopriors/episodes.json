@@ -9,6 +9,18 @@
  },
  "episodes": [
   {
+   "id": "aa8b54e2-eea1-11f1-a330-4bb7827505b6",
+   "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+   "date": "2026-12-03",
+   "duration": 2274,
+   "description": "America doesn’t need to “bring back” manufacturing. It needs to use the capacity it already has. Mark Elliot and Ben Duffield, two of the people behind Palantir Foundry, co-founded Lumaril, which uses AI to increase input from existing manufacturing plants: plastic recyclers, grain elevators, chemical facilities, and more. In this episode, Elad Gil speaks with Mark and Ben about how Lumaril connects to a plant’s existing sensors, cameras, and ERP systems. Mark and Ben talk about how Lumaril’s customer reinforcement learning models learn from the best human operators, then go beyond them, and how this has pushed one grain elevator to about 20% more throughput without any new equipment. They also discuss the impending crisis of knowledge transfer from retiring expert operators, why reindustrialization should start with ‘mothballed’ plants, why they get paid on production instead of selling software, and what they kept and dropped from their time at Palantir. Finally, they explain why the AGI view of self-building factories misses a key question: who’s going to operate them?\n\nSign up for new podcasts every week. Email feedback to show@no-priors.com\n\nFollow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @_markelliot | @lumaril\n\nChapters:\n\n00:00 – Trailer\n\n01:00 – Ben Duffield and Mark Elliot Introduction\n\n01:35 – Palantir early days and hypergrowth\n\n03:40 – Moving into industrial AI\n\n05:36 – Lumaril’s customers\n\n07:24 – Bringing AI into industrial plants\n\n09:57 – The model stack: custom RL models\n\n10:46 – The operator retirement crisis\n\n12:21 – Why we should celebrate the trades\n\n13:59 – Reindustrializing the US\n\n17:03 – Lumaril: Selling production, not software\n\n19:04 – Palantir lessons to keep and unlearn\n\n22:51 – Why Lumaril is forward deployed\n\n24:24 – Hiring for curiosity\n\n27:15 – Designing for the physical world\n\n30:34 – Building for the next 100 years\n\n33:32 – Why the AGI view misses the operator problem\n\n35:55 – Reasons for optimism\n\n37:53 – Conclusion",
+   "audio": "https://traffic.megaphone.fm/PDP9765743126.mp3",
+   "link": "",
+   "image": "",
+   "epnum": 189,
+   "ytId": null
+  },
+  {
    "id": "8fd14988-e40e-11f1-99ee-ebfb28833f04",
    "title": "Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew",
    "date": "2026-11-19",
