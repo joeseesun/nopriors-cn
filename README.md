@@ -4,13 +4,13 @@
 
 ![No Priors 中文精读首页](docs/screenshots/home.png)
 
-> 把 No Priors 全部 190 期节目做成一个可以认真读的中文站：每期一个页面，中文标题与简介、节目音频与视频、英文文稿，以及 189 篇 AI 改写的中文长文精读。
+> 把 No Priors 全部 191 期节目做成一个可以认真读的中文站：每期一个页面，中文标题与简介、节目音频与视频、英文文稿，以及 189 篇 AI 改写的中文长文精读。
 >
 > A Chinese reading companion for **No Priors: Artificial Intelligence | Technology | Startups** — every episode gets its own page with a Chinese title and summary, audio, video, transcript, and (for 189 episodes so far) a long-form Chinese deep read.
 
 [**在线访问 nopriors.qiaomu.ai**](https://nopriors.qiaomu.ai/) · [RSS 全文订阅](https://nopriors.qiaomu.ai/feed.xml) · [单集目录](https://nopriors.qiaomu.ai/archive/) · [llms.txt](https://nopriors.qiaomu.ai/llms.txt) · [MIT License](LICENSE)
 
-**已验证：** `python3 scripts/sitegen/build.py` 本地完整构建 190 个单集页 · 线上 https://nopriors.qiaomu.ai/ 已部署
+**已验证：** `python3 scripts/sitegen/build.py` 本地完整构建 191 个单集页 · 线上 https://nopriors.qiaomu.ai/ 已部署
 
 ## 这是什么
 
@@ -103,7 +103,7 @@ scripts/sitegen/static/        共用前端脚本、结构样式与各站主题�
 
 **No Priors 中文精读** is an unofficial Chinese reading companion for *No Priors: Artificial Intelligence | Technology | Startups* (hosted by Sarah Guo & Elad Gil), live at **https://nopriors.qiaomu.ai/**.
 
-- **190 episodes**, each with a Chinese title and summary, audio player with resume, YouTube embed, and English transcript where available.
+- **191 episodes**, each with a Chinese title and summary, audio player with resume, YouTube embed, and English transcript where available.
 - **189 long-form Chinese deep reads** with a magazine-grade reading experience: section numbering, pull quotes, drop caps, a reading-settings panel (3 themes, 5 open-source Chinese fonts, size / leading / measure / indent), a centered table of contents and reading progress.
 - **Search** with normalization, multi-term matching, ranking and highlighting; **continue listening / reading**; **full-text RSS**.
 - **SEO / GEO**: server-rendered first screen, `Article` + `PodcastEpisode` JSON-LD, a Markdown version of every deep read, `llms.txt`, sitemap, AI crawlers welcome.
