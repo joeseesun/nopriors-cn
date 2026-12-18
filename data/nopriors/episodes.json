@@ -9,6 +9,18 @@
  },
  "episodes": [
   {
+   "id": "e99086a2-f9bf-11f1-a9e9-f3ff43f922e4",
+   "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+   "date": "2026-12-17",
+   "duration": 1687,
+   "description": "AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once? In this end-of-year episode, Elad Gil and Sarah Guo look back at advancements in AI in 2026 and look forward to 2027 and beyond. They cover AI-native drug discovery and why regulation, not science, may be pharma's real bottleneck. They also discuss biohacking and DIY treatment, Claude teaching itself to use a robotic arm in 30 minutes, and AI-driven hardware design. They also touch on the shift from single agents to agent teams, the coming \"vulnpocalypse\" in cybersecurity, and a precise definition of recursive self-improvement (RSI). Plus, Elad predicts that 99% of people will barely notice AI next year, while the 1% using it deeply will move exponentially.\n\nSign up for new podcasts every week. Email feedback to show@no-priors.com\n\nFollow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil \n\nChapters:\n\n00:00 – Trailer\n\n00:32 – Sci-fi recommendations\n\n03:07 – A century of progress in one month\n\n04:10 – Is math a bottleneck for progress?\n\n05:33 – AI in biology and drug discovery\n\n09:01 – Why drug development has stagnated\n\n11:38 – Robotics and AI\n\n13:46 – AI designing its own hardware\n\n15:18 – Inventing around chip and supply-chain bottlenecks\n\n17:57 – Agent swarms, or agent teams?\n\n18:55 – Cybersecurity and the ‘vulnpocalypse’ \n\n22:40 – Acting like you believe in RSI\n\n24:18 – 99% unaffected, 1% massively accelerated\n\n27:14 – Most major AI labs are now public\n\n28:07 – Conclusion",
+   "audio": "https://traffic.megaphone.fm/PDP3056685044.mp3",
+   "link": "",
+   "image": "",
+   "epnum": 191,
+   "ytId": null
+  },
+  {
    "id": "9f4e991a-f453-11f1-870a-5fa37c4fd105",
    "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
    "date": "2026-12-10",
