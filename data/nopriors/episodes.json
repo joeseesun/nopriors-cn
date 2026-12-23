@@ -9,6 +9,18 @@
  },
  "episodes": [
   {
+   "id": "48a0b2ba-fd90-11f1-bf7a-432fe7120438",
+   "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+   "date": "2026-12-22",
+   "duration": 2356,
+   "description": "NVIDIA’s next chapter could reshape not just AI, but America’s economy, national security, and the future of the company itself. In this special episode of No Priors, Sarah Guo and Gavin Baker are joined by Jensen Huang, Founder, President and CEO of NVIDIA to speak about his return to leadership, NVIDIA’s next chapter, and what it will take for America to win the AI race. \n\nJensen explains why AI is an industrial revolution, not just a technology shift, and why America needs to lead across the entire AI stack, from chips and data centers to models, energy, and manufacturing. He discusses NVIDIA’s plans to retain ownership of its computing infrastructure throughout the supply chain, how this could create one of the world’s largest recurring revenue businesses, and the critical steps NVIDIA is taking for national security. They also talk about why open-source models are essential for cybersecurity, and how specialized AI could help every American company become an intelligence company. Finally, Jensen explains NVIDIA’s management team, its approach to succession planning, and his own personal lessons.  \n\nSign up for new podcasts every week. Email feedback to show@no-priors.com\n\nFollow us on Twitter: @NoPriorsPod | @Saranormous | @GavinSBaker | @JensenHuang | @nvidia \n\nChapters:\n\n00:00 - Jensen Huang Introduction\n\n00:45 - Jensen's Return and Personal Reflections\n\n02:05 - Winning the AI Race\n\n04:10 - AI and Reshaping of the Economy \n\n06:10 - NVIDIA and American National Security\n\n08:15 - A New Business Model \n\n11:13 - NVIDIA as a Critical Infrastructure Company\n\n12:48 - Rebuilding Trust and Compliance\n\n17:30 - Open Source and AI Cybersecurity\n\n19:51 - NVIDIA's Open Source Strategy\n\n22:06 - Building Specialized Intelligence\n\n23:30 - NVIDIA's Leadership Architecture\n\n27:30 - Succession Planning and the Next CEO\n\n32:20 - How NVIDIA's 60-Person Management Team Works\n\n34:45 - Empowerment Through Transparency\n\n36:37 - Jensen's Next Chapter and NVIDIA's Future\n\n39:16 - Conclusion",
+   "audio": "https://traffic.megaphone.fm/PDP9010028082.mp3",
+   "link": "",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/48a0b2ba-fd90-11f1-bf7a-432fe7120438/image/92cab4ea0e5a1d1fc297091d1b4f224f.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "epnum": 192,
+   "ytId": null
+  },
+  {
    "id": "e99086a2-f9bf-11f1-a9e9-f3ff43f922e4",
    "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
    "date": "2026-12-17",
